@@ -1,6 +1,6 @@
 **Computer Science 3357**  
-**Fall 2015 - Assignment 1, Part 1**
-** Jeff Shantz**
+**Fall 2015 - Assignment 1, Part 1**  
+**Jeff Shantz**
 
 ## Assignment 1, Part 1 - Client (35%)
 
